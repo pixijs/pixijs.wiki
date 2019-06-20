@@ -1,4 +1,4 @@
-## New site launched!
+## Main site
 
 All things pixi such as overview, tutorials, projects and examples can be found here [Pixijs.com](http://www.pixijs.com/)
 
