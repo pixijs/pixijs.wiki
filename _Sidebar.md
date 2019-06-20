@@ -19,6 +19,7 @@
 - [[Creating Filters|v5-Creating-filters]]
 - [[Custom Application|v5-Custom-Application-GameLoop]]
 - [[Boilerplates|v5-Boilerplate]]
+- [[Resources & Plugins|v5-Resources]]
 
 **Version 4**
 - [[Tips, Tricks, and Pitfalls|v4-Tips,-Tricks,-and-Pitfalls]]
