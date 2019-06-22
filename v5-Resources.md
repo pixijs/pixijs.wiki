@@ -19,10 +19,15 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 - [pixi-spine](https://github.com/pixijs/pixi-spine) is runtime for [EsotericSoftware Spine](https://esotericsoftware.com), based on [spine-ts runtime](https://github.com/EsotericSoftware/spine-runtimes/tree/3.7/spine-ts)
 - [pixi-tiled](https://github.com/eXponenta/pixi-tiled) loads [Tiled](https://www.mapeditor.org/) projects, but doesnt work with tilemap yet
 
+## Camera and transforms
+
+- [pixi-viewport](https://github.com/davidfig/pixi-viewport/tree/pixi-v5) by @davidfig, very easy to use 2d Camera
+- [pixi-projection](https://github.com/pixijs/pixi-projection/) - 2.5D and 3D camera and transforms.
+
 ## Other plugins
 
-- https://github.com/pixijs/pixi-layers/
-- https://github.com/pixijs/pixi-tilemap/
+- [pixi-layers](https://github.com/pixijs/pixi-layers/), Layer-based rendering, saves a lot of time for 2d games with multiple layers (nickname, character, shadows). Required for lighting plugins!
+- [pixi-tilemap](https://github.com/pixijs/pixi-tilemap/), fast low-level helper for tilemaps, standard and isometry. Faster than collection of sprites, a bit faster than `PIXI.Graphics`, avoids spritesheet edge artifacts. Want 30000 tiles on screen? OK. Want a million? Just spawn multiple tilemaps.
 
 ## Community
 
