@@ -1,18 +1,21 @@
-[[/images/pixijs-logo-cropped.png]]
+[[![Ω]🧿🕳🕷♾🧼🛸🧪✝️🧬🎚🗝🕋⛩![](https://github.com/organizations/noosphericus-epeople)🚦]].:.
 
-[[:house: Home|Home]]
+***
 
-[[:family_man_woman_girl_boy: Team|Core-Team]]
 
-[[:question: FAQs|FAQs]]
+[[🌏 Home|Home]]
 
-[[:beginner: Getting Started|Getting-Started]]
+[[⚓️ Team|Core-Team]]
 
-[:rocket: Website](http://www.pixijs.com/)
+[[👁‍🗨 FAQs|FAQs]]
 
-[:floppy_disk: Releases](https://github.com/pixijs/pixi.js/releases)
+[[🐽 Getting Started|Getting-Started]]
 
-[:moneybag: Donate](https://www.patreon.com/user?u=2384552)
+[👽 Website](http://www.pixijs.com/)
+
+[☄ Releases](https://github.com/pixijs/pixi.js/releases)
+
+[💸 Donate](https://www.patreon.com/user?u=2384552)
 
 **Version 5**
 - [[Migration Guide|v5-Migration-Guide]]
