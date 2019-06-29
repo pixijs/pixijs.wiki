@@ -2,12 +2,16 @@
 
 All things pixi such as overview, tutorials, projects and examples can be found here [Pixijs.com](http://www.pixijs.com/)
 
-## Guides and Tutorials
+## Tutorials
+
+- [Setting up PixiJS BitmapText](https://www.adammarcwilliams.co.uk/creating-bitmap-text-pixi/)
+- [PixiJS Spritesheet tutorial](http://www.html5gamedevs.com/topic/40955-pixijs-spritesheet-tutorial/) from author of [TexturePacker](https://www.codeandweb.com/texturepacker) tool.
+
+## Guides
 
 - [Learning PixiJS](https://github.com/kittykatattack/learningPixi) , for v4
 - [Pixi Starfighter tutorial](https://github.com/ivanpopelyshev/pixi-starfighter) Work in progress
-- [Setting up PixiJS BitmapText](https://www.adammarcwilliams.co.uk/creating-bitmap-text-pixi/)
-- [PixiJS Spritesheet tutorial](http://www.html5gamedevs.com/topic/40955-pixijs-spritesheet-tutorial/) from author of [TexturePacker](https://www.codeandweb.com/texturepacker) tool.
+- [Tic Tac Toe](https://github.com/8Observer8/tic-tac-toe-socketio-ts) with detailed commits. Work in progress
 
 ## Text & Input
 
