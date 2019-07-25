@@ -20,6 +20,6 @@ https://www.pixiplayground.com/#/edit/qjI_XLeNbxnRmI~2Mndwg
 
 PixiJS cannot detect pixels with alpha=0, so we have to take it in our hands.
 
-[First demo](https://www.pixiplayground.com/#/edit/EOxtz6zy7rsr2ryzzPNBC) allows to generate hitmap, 1 bits per pixel of baseTexture, and use it for perfect mouseover: 
+[First demo](https://www.pixiplayground.com/#/edit/EOxtz6zy7rsr2ryzzPNBC) allows to generate hitmap, 1 bits per pixel of baseTexture, and use it for perfect mouseover.
 
-[Second demo](https://www.pixiplayground.com/#/edit/E0zWdinWc3u0ay~Qgg3iF) stores all the colors, 4 bytes per pixel, and allows to detect colors, it returns an array of 4 elements, [R,G,B,A], which are converted to hex tint for sample square: 
+[Second demo](https://www.pixiplayground.com/#/edit/E0zWdinWc3u0ay~Qgg3iF) stores all the colors, 4 bytes per pixel, and allows to detect colors, it returns an array of 4 elements, [R,G,B,A], which are converted to hex tint for sample square.
