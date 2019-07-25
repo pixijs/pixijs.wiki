@@ -18,7 +18,7 @@ https://www.pixiplayground.com/#/edit/qjI_XLeNbxnRmI~2Mndwg
 
 ### Pixel-Perfect interaction
 
-PixiJS cannot detect pixels with alpha=0, so you have to take it in your hands.
+PixiJS cannot detect pixels with alpha=0, so we have to take it in our hands.
 
 [First demo](https://www.pixiplayground.com/#/edit/EOxtz6zy7rsr2ryzzPNBC) allows to generate hitmap, 1 bits per pixel of baseTexture, and use it for perfect mouseover: 
 
