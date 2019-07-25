@@ -17,6 +17,7 @@
 **Version 5**
 - [[Migration Guide|v5-Migration-Guide]]
 - [[Creating Filters|v5-Creating-filters]]
+- [[Hacks|v5-Hacks]]
 - [[Custom Application|v5-Custom-Application-GameLoop]]
 - [[Boilerplates|v5-Boilerplate]]
 - [[Resources & Plugins|v5-Resources]]
