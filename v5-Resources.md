@@ -22,6 +22,7 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 
 - [pixi-spine](https://github.com/pixijs/pixi-spine) is runtime for [EsotericSoftware Spine](https://esotericsoftware.com), based on [spine-ts runtime](https://github.com/EsotericSoftware/spine-runtimes/tree/3.7/spine-ts)
 - [pixi-tiled](https://github.com/eXponenta/pixi-tiled) loads [Tiled](https://www.mapeditor.org/) projects, but doesnt work with tilemap yet
+- [pixi-poly](https://github.com/eXponenta/pixi-poly) integration with CodeAndWeb [Physics Editor](https://www.codeandweb.com/physicseditor). Cheap outline, shape interaction for sprites.
 
 ## Camera and transforms
 
