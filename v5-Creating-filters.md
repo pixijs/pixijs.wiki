@@ -134,9 +134,9 @@ Unfortunately, in v5 it crashes because `input` is not RenderTarget but RenderTe
 
 However, I advice you to remove it completely in favor of built-in `inputSize` uniform, `inputSize.xy` is the size of filter area in pixels, exactly the same as `dimensions`. In that case you can remove extra code from constructor and `apply` function.
 
-### v4 padding issue
+### v4 padding difference
 
-Padding in v5 applied before autoFit, in v4 it was applied after. That leads to the issue:
+Padding in v5 applied before autoFit, in v4 it was applied after. That leads to the issue that blurFilter an other filters with padding are treated differently:
 https://github.com/pixijs/pixi.js/issues/5969
 
 ## Multi-pass filters
