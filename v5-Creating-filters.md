@@ -134,6 +134,11 @@ Unfortunately, in v5 it crashes because `input` is not RenderTarget but RenderTe
 
 However, I advice you to remove it completely in favor of built-in `inputSize` uniform, `inputSize.xy` is the size of filter area in pixels, exactly the same as `dimensions`. In that case you can remove extra code from constructor and `apply` function.
 
+### v4 padding issue
+
+Padding in v5 applied before autoFit, in v4 it was applied after. That leads to the issue:
+https://github.com/pixijs/pixi.js/issues/5969
+
 ## Multi-pass filters
 
 Filters can use temporary renderTextures to apply shader two times, or to apply inner filters
