@@ -18,6 +18,10 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 - [TextInput](https://github.com/Mwni/PIXI.TextInput) by @Mwni
 - [HTML Element Wrapper](https://github.com/EneaEntertainment/pixi-html-element-wrapper) by @EneaEntertainment
 
+## Vector Graphics
+
+- [pixi5-svg](https://github.com/eXponenta/pixi5-svg) Allows to load SVG in Graphics. Works only with ES6.
+
 ## Tool integration
 
 - [pixi-spine](https://github.com/pixijs/pixi-spine) is runtime for [EsotericSoftware Spine](https://esotericsoftware.com), based on [spine-ts runtime](https://github.com/EsotericSoftware/spine-runtimes/tree/3.7/spine-ts)
