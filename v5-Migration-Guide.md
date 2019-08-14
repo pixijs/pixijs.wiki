@@ -23,6 +23,8 @@ const renderer = new PIXI.Renderer({ width: 800, height: 600, transparent: true 
 
 * Note: Adding `transparent: true` in Renderer or Application constructor options might help with strange artifacts on some devices, but it might reduce FPS. It's much better than `preserveDrawingBuffer: true`.
 
+* If you need the v4 default behavior of resizing the canvas using css pixels, add `autoDensity: true` to the options.
+
 ### Mesh, Plane, Rope
 
 PixiJS v5 introduces a new class called `PIXI.Mesh`. This allows overriding the default shader and the ability to add more attributes to geometry. For [example](https://pixijs.io/examples/#/mesh/triangle-textured.js), you can add colors to vertices.
