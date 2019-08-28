@@ -47,5 +47,5 @@ graphics.geometry._indexBuffer.update(new Uint32Array(graphics.geometry.indices)
 
 Alternatively: patch this line, use Uint32Array https://github.com/pixijs/pixi.js/blob/dev/packages/graphics/src/GraphicsGeometry.js#L554
 
-But its dangerous zone, becouse some devices browsers dosn't support webgl2 or `OES_element_index_uint`, and you cant't use Uint32Array of them.
-Currently Webgl2 disabled on any non-apple mobiles, and you must force it via ` PIXI.settings.PREFER_ENV = PIXI.PIXI.ENV.WEBGL2`
+Its dangerous zone, because some devices browsers dosn't support webgl2 or `OES_element_index_uint`, and you cant't use Uint32Array there.
+Currently Webgl2 disabled for all non-apple mobiles, and you must force it via ` PIXI.settings.PREFER_ENV = PIXI.PIXI.ENV.WEBGL2`
