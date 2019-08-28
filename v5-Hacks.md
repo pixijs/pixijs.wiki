@@ -29,3 +29,20 @@ PixiJS cannot detect pixels with alpha=0, so we have to take it in our hands.
 [First demo](https://www.pixiplayground.com/#/edit/EOxtz6zy7rsr2ryzzPNBC) allows to generate hitmap, 1 bits per pixel of baseTexture, and use it for perfect mouseover.
 
 [Second demo](https://www.pixiplayground.com/#/edit/E0zWdinWc3u0ay~Qgg3iF) stores all the colors, 4 bytes per pixel, and allows to detect colors, it returns an array of 4 elements, [R,G,B,A], which are converted to hex tint for sample square.
+
+## PIXI.Graphics
+
+### Removing 65k vertices limitation
+
+Regarding issues #6047 , #5973 and many others. If you put too many lines and shapes to graphics, output may look wrong. Here's workaround:
+
+https://www.pixiplayground.com/#/edit/NGOapxXGbS5btz5KS7Dge
+
+Execute this if graphics was changed before the render.
+```js
+graphics.geometry.updateBatches();
+// try commenting that to see Uint16 overflow
+graphics.geometry._indexBuffer.update(new Uint32Array(graphics.geometry.indices));
+```
+
+Alternatively: patch this line, use Uint32Array https://github.com/pixijs/pixi.js/blob/dev/packages/graphics/src/GraphicsGeometry.js#L554
