@@ -52,6 +52,8 @@ Currently Webgl2 disabled for all non-apple mobiles, and you must force it via `
 
 ## How to write custom blending
 
+### Single color blending
+
 Easy version, if you want to blend a container with certain color: https://www.pixiplayground.com/#/edit/N2y7nxvANk0ibz8vwXVmU
 
 You might want to change how it handles alpha, preserve source alpha as an example.
