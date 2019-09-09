@@ -49,3 +49,14 @@ Alternatively: patch this line, use Uint32Array https://github.com/pixijs/pixi.j
 
 Its dangerous zone, because some devices browsers dosn't support webgl2 or `OES_element_index_uint`, and you cant't use Uint32Array there.
 Currently Webgl2 disabled for all non-apple mobiles, and you must force it via ` PIXI.settings.PREFER_ENV = PIXI.PIXI.ENV.WEBGL2`
+
+## How to write custom blending
+
+Easy version, if you want to blend a container with certain color: https://www.pixiplayground.com/#/edit/N2y7nxvANk0ibz8vwXVmU
+
+You might want to change how it handles alpha, preserve source alpha as an example.
+
+Cb stands for "color of backdrop", target color.
+Cs stands for "color of source" , bunny texture.
+
+Formulae is taken from css blending documentation, https://www.w3.org/TR/compositing-1/#blendingoverlay
