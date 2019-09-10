@@ -62,3 +62,13 @@ Cb stands for "color of backdrop", target color.
 Cs stands for "color of source" , bunny texture.
 
 Formulae is taken from css blending documentation, https://www.w3.org/TR/compositing-1/#blendingoverlay
+
+## Filters
+
+### Re-use previous frame of filtered object
+
+This hack gives you ability to re-use previous frame of filter to produce new frame, for example as a alpha trail: https://www.pixiplayground.com/#/edit/WHVpFCdiTiTe70dJvahf8
+
+It doesn't belong to a plugin yet.
+
+
