@@ -12,7 +12,7 @@
 
 [:floppy_disk: Releases](https://github.com/pixijs/pixi.js/releases)
 
-[:moneybag: Donate](https://www.patreon.com/user?u=2384552)
+[:moneybag: Sponsor](https://opencollective.com/pixijs)
 
 **Version 5**
 - [[Migration Guide|v5-Migration-Guide]]
