@@ -27,7 +27,7 @@ const renderer = new PIXI.Renderer({ width: 800, height: 600, transparent: true 
 
 Not everything went to params. To enable WebGL1 even if WebGL2 is available, use
 
-```
+```js
 PIXI.settings.PREFER_ENV = PIXI.ENV.WEBGL;
 ```
 
