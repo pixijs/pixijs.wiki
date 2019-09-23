@@ -25,6 +25,12 @@ const renderer = new PIXI.Renderer({ width: 800, height: 600, transparent: true 
 
 * If you need the v4 default behavior of resizing the canvas using css pixels, add `autoDensity: true` to the options.
 
+Not everything went to params. To enable WebGL1 even if WebGL2 is available, use
+
+```
+PIXI.settings.PREFER_ENV = PIXI.ENV.WEBGL;
+```
+
 ### Mesh, Plane, Rope
 
 PixiJS v5 introduces a new class called `PIXI.Mesh`. This allows overriding the default shader and the ability to add more attributes to geometry. For [example](https://pixijs.io/examples/#/mesh/triangle-textured.js), you can add colors to vertices.
