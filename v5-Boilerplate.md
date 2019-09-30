@@ -5,4 +5,4 @@ Here's the list of boilerplate projects made by PixiJS fans:
 * **PixiJS + TypeScript + Webpack + pixi-sound**<br>[bigtimebuddy/pixi-sound-webpack-example](https://github.com/bigtimebuddy/pixi-sound-webpack-example/tree/typescript)
 * **PixiJS + TypeScript + Browserify**<br>[jkanchelov/pixi-typescript-boilerplate/](https://github.com/jkanchelov/pixi-typescript-boilerplate/)
 * **PixiJS + Node-Webkit**<br>[djmisterjon/pixi-nwjs-starter](https://github.com/djmisterjon/pixi-nwjs-starter)
-* **PixiJS + planckjs**<br>[dacatchman/pixi-planckjs-demo](https://github.com/dacatchman/pixi-planckjs-demo)
+* **PixiJS + Planck (Box2D)**<br>[dacatchman/pixi-planckjs-demo](https://github.com/dacatchman/pixi-planckjs-demo)
