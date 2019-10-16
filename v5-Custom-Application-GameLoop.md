@@ -1,6 +1,6 @@
 PixiJS v5 introduces application plugins, however most people prefere to make their own application class and gameloop.
 
-All the code from this article can be reproduced in our [examples page](http://pixijs.io/examples/?v=next-interaction#/basics/basic.js)
+All the code from this article can be reproduced in our [examples page](https://pixijs.io/examples/#/demos-basic/container.js)
 
 ### Default Application
 
