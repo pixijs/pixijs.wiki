@@ -78,7 +78,7 @@ It doesn't belong to a plugin yet.
 es3 shader language for webgl2 is supported only if you specify `#versio﻿n 300 es` in the beginning of shader code.
 
 That wont work:
-```
+```js
 const frag = `
 #versio﻿n 300 es
 ...
@@ -87,7 +87,7 @@ const frag = `
 
 That should work:
 
-```
+```js
 const frag = `#versio﻿n 300 es
 ...
 `;
