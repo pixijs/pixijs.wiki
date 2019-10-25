@@ -71,4 +71,27 @@ This hack gives you ability to re-use previous frame of filter to produce new fr
 
 It doesn't belong to a plugin yet.
 
+## Shaders
+
+### ES3
+
+es3 shader language for webgl2 is supported only if you specify `#versio﻿n 300 es` in the beginning of shader code.
+
+That wont work:
+```
+const frag = `
+#versio﻿n 300 es
+...
+`;
+```
+
+That should work:
+
+```
+const frag = `#versio﻿n 300 es
+...
+`;
+```
+
+Place in PixiJS source code where that workaround is introduced: https://github.com/pixijs/pixi.js/blob/dev/packages/core/src/shader/Program.js#L53
 
