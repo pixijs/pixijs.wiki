@@ -40,6 +40,7 @@ https://www.pixiplayground.com/#/edit/NGOapxXGbS5btz5KS7Dge
 
 Execute this if graphics was changed before the render.
 ```js
+graphics.finishPoly(); // in case you didnt use closed paths
 graphics.geometry.updateBatches();
 // try commenting that to see Uint16 overflow
 graphics.geometry._indexBuffer.update(new Uint32Array(graphics.geometry.indices));
