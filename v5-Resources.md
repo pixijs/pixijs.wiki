@@ -17,6 +17,7 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 
 - [PixiJS Free Transform Tool](https://github.com/jedateach/pixijs-free-transform-tool) by @jedateach provides controls for transforming position, size, and rotation of Pixi.js Display Objects.
 - [gstatsjs](https://github.com/eXponenta/gstatsjs) shows graphics statistics (texture count, draw calls) for WebGL applications, tested on PixiJS and Phaser.
+- [Pixi Console](https://github.com/jkanchelov/pixi-console) Shows errors from actual console, useful for debugging mobile games.
 
 ## Text & Input
 
