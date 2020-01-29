@@ -40,6 +40,10 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 - [pixi-viewport](https://github.com/davidfig/pixi-viewport/tree/pixi-v5) by @davidfig, very easy to use 2d Camera
 - [pixi-projection](https://github.com/pixijs/pixi-projection/) - 2.5D and 3D camera and transforms.
 
+## Integration with platforms and frameworks
+
+- [bs-pixi](https://github.com/ambientlight/bs-pixi) by @ambientlight , integration with ReasonML
+
 ## Other plugins
 
 - [pixi-layers](https://github.com/pixijs/pixi-layers/), Layer-based rendering, saves a lot of time for 2d games with multiple layers (nickname, character, shadows). Required for lighting plugins!
