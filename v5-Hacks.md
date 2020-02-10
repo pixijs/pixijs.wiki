@@ -20,6 +20,8 @@ Its possible to ignore parts of parent transform, if you know how Matrices work.
 
 https://www.pixiplayground.com/#/edit/qjI_XLeNbxnRmI~2Mndwg
 
+One of users provided alternative implementation with more features: https://github.com/pixijs/pixi.js/issues/6393
+
 ## PIXI.Sprite
 
 ### Pixel-Perfect interaction
