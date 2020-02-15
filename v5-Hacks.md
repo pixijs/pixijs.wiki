@@ -101,3 +101,17 @@ Place in PixiJS source code where that workaround is introduced: https://github.
 ### ShaderToy buffers
 
 Port of example with buffers: https://www.pixiplayground.com/#/edit/iITifzG1lQqrpvf5wQfGK is port of https://www.shadertoy.com/view/ld3GWS
+
+
+### Prevent pinch gesture in Chrome 
+
+Related from https://github.com/pixijs/pixi.js/issues/6414
+
+For preventing page zoom you should prevent `wheel` event:
+```js
+window.addEventListener('wheel', e=>{
+    e.preventDefault();
+}, {passive: false});
+```
+
+Demo: https://www.pixiplayground.com/#/edit/qjyV1YQMdfWc-db8AVGd2
