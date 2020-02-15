@@ -6,6 +6,7 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 
 - [Setting up PixiJS BitmapText](https://www.adammarcwilliams.co.uk/creating-bitmap-text-pixi/)
 - [PixiJS Spritesheet tutorial](http://www.html5gamedevs.com/topic/40955-pixijs-spritesheet-tutorial/) from author of [TexturePacker](https://www.codeandweb.com/texturepacker) tool.
+- [How to make jigsaw game](https://github.com/proudcat/pixi-jigsaw) with webpack and es8, by @proudcat
 
 ## Guides
 
