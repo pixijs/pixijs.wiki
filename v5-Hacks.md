@@ -106,7 +106,7 @@ Port of example with buffers: https://www.pixiplayground.com/#/edit/iITifzG1lQqr
 
 ### Prevent pinch gesture in Chrome 
 
-Related from https://github.com/pixijs/pixi.js/issues/6414
+Related to https://github.com/pixijs/pixi.js/issues/6414
 
 For preventing page zoom you should prevent `wheel` event:
 ```js
