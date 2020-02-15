@@ -102,6 +102,7 @@ Place in PixiJS source code where that workaround is introduced: https://github.
 
 Port of example with buffers: https://www.pixiplayground.com/#/edit/iITifzG1lQqrpvf5wQfGK is port of https://www.shadertoy.com/view/ld3GWS
 
+## Interaction
 
 ### Prevent pinch gesture in Chrome 
 
