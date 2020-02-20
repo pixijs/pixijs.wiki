@@ -53,6 +53,8 @@ Alternatively: patch this line, use Uint32Array https://github.com/pixijs/pixi.j
 Its dangerous zone, because some devices browsers dosn't support webgl2 or `OES_element_index_uint`, and you cant't use Uint32Array there.
 Currently Webgl2 disabled for all non-apple mobiles, and you must force it via ` PIXI.settings.PREFER_ENV = PIXI.PIXI.ENV.WEBGL2`
 
+**UPDATE: This has been fixed in [#6417](https://github.com/pixijs/pixi.js/pull/6417), will be released in 5.3.0.**
+
 ## How to write custom blending
 
 ### Single color blending
