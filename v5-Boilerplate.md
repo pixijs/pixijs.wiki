@@ -6,3 +6,4 @@ Here's the list of boilerplate projects made by PixiJS fans:
 * **PixiJS + TypeScript + Parcel**<br>[jkanchelov/pixi-typescript-boilerplate/](https://github.com/jkanchelov/pixi-typescript-boilerplate/) - Beginner friendly template for pixi.js with Parcel
 * **PixiJS + Node-Webkit**<br>[djmisterjon/pixi-nwjs-starter](https://github.com/djmisterjon/pixi-nwjs-starter)
 * **PixiJS + Planck (Box2D)**<br>[dacatchman/pixi-planckjs-demo](https://github.com/dacatchman/pixi-planckjs-demo)
+* **PixiJS + Webpack (no typescript)** - [proudcat/pixi-webpack-demo](https://github.com/proudcat/pixi-webpack-demo)
