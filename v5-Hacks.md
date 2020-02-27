@@ -118,3 +118,9 @@ window.addEventListener('wheel', e=>{
 ```
 
 Demo: https://www.pixiplayground.com/#/edit/qjyV1YQMdfWc-db8AVGd2
+
+## WebGL2 features
+
+### Texture formats
+
+You can use different texture formats by making your own resource, based on `BufferResource` code: https://github.com/pixijs/pixi.js/issues/6436
