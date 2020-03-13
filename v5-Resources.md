@@ -45,6 +45,7 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 
 ## Integration with platforms and frameworks
 
+- [react-pixi-fiber](https://github.com/michalochman/react-pixi-fiber) by @michalochman , integration with React
 - [bs-pixi](https://github.com/ambientlight/bs-pixi) by @ambientlight , integration with ReasonML
 
 ## Other plugins
