@@ -106,6 +106,19 @@ Port of example with buffers: https://www.pixiplayground.com/#/edit/iITifzG1lQqr
 
 ## Extract
 
+In general, for any case that is not working, we recommend to switch to renderTexture form of Extract:
+
+```js
+const renderTexture = PIXI.RenderTexture.create({width:1, height:1}); // enter your size , maybe from app.screen
+renderer.render(container, renderTexture);
+const pixels = renderer.extract.pixels (renderTexture);
+renderTexture.destroy();
+```
+
+That will ensure there's no problem with bounds or repositioning of container (detach from parent issue).
+
+### FilterArea
+
 PixiJS extract example is not full: it does use `bounds`, but if you use filters and `filterArea` - it will not enlarge the resulting area of screenshot to hold your filter output.
 
 The answer is here: https://github.com/pixijs/pixi.js/issues/6498#issuecomment-604397290
