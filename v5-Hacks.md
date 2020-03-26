@@ -119,9 +119,9 @@ That will ensure there's no problem with bounds or repositioning of container (d
 
 ### FilterArea
 
-PixiJS extract example is not full: it does use `bounds`, but if you use filters and `filterArea` - it will not enlarge the resulting area of screenshot to hold your filter output.
+PixiJS extract example https://pixijs.io/examples/#/demos-advanced/screenshot.js cannot be combined with filter examples easily: extract does use `bounds`, but if you use filters and `filterArea` - it will not enlarge the resulting area of screenshot to hold your filter output.
 
-The answer is here: https://github.com/pixijs/pixi.js/issues/6498#issuecomment-604397290
+The answer is here: https://github.com/pixijs/pixi.js/issues/6498#issuecomment-604397290 - use renderTexture approach or switch to mesh-shader instead of filter.
 
 ## Interaction
 
