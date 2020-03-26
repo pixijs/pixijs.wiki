@@ -104,6 +104,12 @@ Place in PixiJS source code where that workaround is introduced: https://github.
 
 Port of example with buffers: https://www.pixiplayground.com/#/edit/iITifzG1lQqrpvf5wQfGK is port of https://www.shadertoy.com/view/ld3GWS
 
+## Extract
+
+PixiJS extract example is not full: it does use `bounds`, but if you use filters and `filterArea` - it will not enlarge the resulting area of screenshot to hold your filter output.
+
+The answer is here: https://github.com/pixijs/pixi.js/issues/6498#issuecomment-604397290
+
 ## Interaction
 
 ### Prevent pinch gesture in Chrome 
