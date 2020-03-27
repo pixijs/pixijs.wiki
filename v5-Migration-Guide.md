@@ -130,6 +130,10 @@ const baseTexture = PIXI.BaseTexture.from(canvas);
 
 That API also allows to use pure WebGL and 2d context calls, see the [gradient example](https://pixijs.io/examples/#/textures/gradient-resource.js). 
 
+### BaseTexture.source
+
+Has been moved to `baseTexture.resource.source`, moved into resource corresponding to the baseTexture. `baseTexture.resource` does not exist for RenderTexture, and source does not exist for resources that dont have source.
+
 ### Graphics Interaction
 
 If you use transparent interactive graphics trick, make sure that you use specify alpha=0 for all element, not for its parts. How PixiJS deals with shapes that have alpha=0 is considered undefined behaviour. We might change it back, but we have no guarantees about it. 
