@@ -138,6 +138,10 @@ window.addEventListener('wheel', e=>{
 
 Demo: https://www.pixiplayground.com/#/edit/qjyV1YQMdfWc-db8AVGd2
 
+### Masked elements dont work
+
+If you use Container as a mask, you have to override that container `containsPoint` method because we dont have implementation of interaction for container mask yet: https://github.com/pixijs/pixi.js/issues/6509
+
 ## WebGL2 features
 
 ### Texture formats
