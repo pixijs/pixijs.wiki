@@ -47,6 +47,7 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 
 - [react-pixi-fiber](https://github.com/michalochman/react-pixi-fiber) by @michalochman , integration with React
 - [bs-pixi](https://github.com/ambientlight/bs-pixi) by @ambientlight , integration with ReasonML
+- [vispipe](https://github.com/JunkyByte/vispipe) Project pipes python commands to pixijs and back
 
 ## Other plugins
 
