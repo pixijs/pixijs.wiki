@@ -26,6 +26,7 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 - [TextInput](https://github.com/Mwni/PIXI.TextInput) by @Mwni
 - [HTML Element Wrapper](https://github.com/EneaEntertainment/pixi-html-element-wrapper) by @EneaEntertainment
 - [PIXI MultiStyle Text](https://github.com/tleunen/pixi-multistyle-text) by @tleunen
+- [HTMLText](https://github.com/pixijs/pixi-html-text) by @bigtimebuddy
 
 ## Vector Graphics
 
