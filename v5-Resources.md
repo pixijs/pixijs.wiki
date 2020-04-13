@@ -46,7 +46,7 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 
 ## Shaders
 
-- (pixi-batch-renderer)[https://github.com/pixijs/pixi-batch-renderer/] Good documented plugin for custom batch rendering.
+- [pixi-batch-renderer](https://github.com/pixijs/pixi-batch-renderer/) Good documented plugin for custom batch rendering.
 
 ## Integration with platforms and frameworks
 
