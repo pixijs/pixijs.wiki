@@ -50,7 +50,7 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 
 ## User interface (UI)
 
-- [puxi-ui](https://github.com/pixijs/pixi-ui) This is old pixi-ui plugin, converted to v5 and properly documented. API reminds Unity.
+- [puxi-ui](https://github.com/pixijs/pixi-ui) This is old pixi-ui plugin, converted to v5 and properly documented. API reminds of Unity.
 
 ## Integration with platforms and frameworks
 
