@@ -44,6 +44,10 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 - [pixi-viewport](https://github.com/davidfig/pixi-viewport/tree/pixi-v5) by @davidfig, very easy to use 2d Camera
 - [pixi-projection](https://github.com/pixijs/pixi-projection/) - 2.5D and 3D camera and transforms.
 
+## Shaders
+
+- (pixi-batch-renderer)[https://github.com/pixijs/pixi-batch-renderer/] Good documented plugin for custom batch rendering.
+
 ## Integration with platforms and frameworks
 
 - [react-pixi-fiber](https://github.com/michalochman/react-pixi-fiber) by @michalochman , integration with React
