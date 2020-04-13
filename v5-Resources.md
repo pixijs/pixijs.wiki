@@ -48,7 +48,7 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 
 - [pixi-batch-renderer](https://github.com/pixijs/pixi-batch-renderer/) Good documented plugin for custom batch rendering.
 
-## User Interface (UI)
+## User interface (UI)
 
 - [puxi-ui](https://github.com/pixijs/pixi-ui) This is old pixi-ui plugin, converted to v5 and properly documented. API reminds Unity.
 
