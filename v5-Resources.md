@@ -38,6 +38,7 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 - [pixi-spine-debug](https://github.com/sbfkcel/pixi-spine-debug) by @sbfkcel shows spine object bones and bounds.
 - [pixi-tiled](https://github.com/eXponenta/pixi-tiled) loads [Tiled](https://www.mapeditor.org/) projects, support ortho tilemaps without compression (base64 is coming soon), include animated tiles. 
 - [pixi-poly](https://github.com/eXponenta/pixi-poly) integration with CodeAndWeb [Physics Editor](https://www.codeandweb.com/physicseditor). Cheap outline, shape interaction for sprites.
+- [pixi-live2d-display](https://github.com/guansss/pixi-live2d-display) Integration with live2d 2.1 , waiting for update to 4
 
 ## Camera and transforms
 
