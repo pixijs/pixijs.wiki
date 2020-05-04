@@ -12,6 +12,7 @@ The Core Team is comprised of a handful of dedicated individuals who volunteer t
 |**Stafford Williams**  | Member            | 🇦🇺        | [@staff0rd](https://github.com/staff0rd)              | [@staff0rd](https://twitter.com/staff0rd)                 |
 |**Andrew Start**       | Member            | :us:      | [@andrewstart](https://github.com/andrewstart)        |                                                           |
 |**Yevhenii Huselietov**  | Member            | 🇺🇦        | [@cursedcoder](https://github.com/cursedcoder)              | [@cursedcoder](https://twitter.com/cursedcoder)                 |
+|**Shukant Kumar Pal**  | Member            | :us:        | [@SukantPal](https://github.com/SukantPal)              | [@ShukantP](https://twitter.com/ShukantP)   
 
 ## Roles
 
