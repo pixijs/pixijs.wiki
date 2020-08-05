@@ -27,10 +27,12 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 - [HTML Element Wrapper](https://github.com/EneaEntertainment/pixi-html-element-wrapper) by @EneaEntertainment
 - [PIXI MultiStyle Text](https://github.com/tleunen/pixi-multistyle-text) by @tleunen
 - [HTMLText](https://github.com/pixijs/pixi-html-text) by @bigtimebuddy
+- [Web Font Loader](https://github.com/miltoncandelero/pixi-webfont-loader) by @miltoncandelero
 
 ## Vector Graphics
 
-- [pixi5-svg](https://github.com/eXponenta/pixi5-svg) Allows to load SVG in Graphics. Works only with ES6.
+- [pixi5-svg](https://github.com/eXponenta/pixi5-svg) Allows to load SVG in Graphics. Works only with ES6. by @eXponenta
+- [pixi-svg](https://github.com/bigtimebuddy/pixi-svg) by @bigtimebuddy
 
 ## Tool integration
 
