@@ -20,6 +20,7 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 - [PixiJS Free Transform Tool](https://github.com/jedateach/pixijs-free-transform-tool) by @jedateach provides controls for transforming position, size, and rotation of Pixi.js Display Objects.
 - [gstatsjs](https://github.com/eXponenta/gstatsjs) shows graphics statistics (texture count, draw calls) for WebGL applications, tested on PixiJS and Phaser.
 - [Pixi Console](https://github.com/jkanchelov/pixi-console) by @jkanchelov Shows errors from actual console, useful for debugging mobile games.
+- [pixi-fiddle](https://github.com/SukantPal/pixi-fiddle) made & used by [@SukantPal](https://github.com/SukantPal) for using creating "fiddles" (like JSFiddle) to test features in the local PixiJS build
 
 ## Text & Input
 
@@ -48,9 +49,10 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 - [pixi-viewport](https://github.com/davidfig/pixi-viewport/tree/pixi-v5) by @davidfig, very easy to use 2d Camera
 - [pixi-projection](https://github.com/pixijs/pixi-projection/) - 2.5D and 3D camera and transforms.
 
-## Shaders
+## Performance
 
-- [pixi-batch-renderer](https://github.com/pixijs/pixi-batch-renderer/) Good documented plugin for custom batch rendering.
+- [pixi-batch-renderer](https://github.com/pixijs/pixi-batch-renderer/) by [@SukantPal](https://github.com/SukantPal), good documented plugin for custom batch rendering.
+- [pixi-essentials](https://github.com/SukantPal/pixi-essentials) by [@SukantPal](https://github.com/SukantPal), a mini-SDK for enterprise-level applications built for performance
 
 ## User interface (UI)
 
