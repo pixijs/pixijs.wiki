@@ -1,7 +1,5 @@
 Here's the list of boilerplates made by pixi fans:
 
-**PixiJS + TypeScript + Babel + Webpack**<br>[jkanchelov/pixi-typescript-boilerplate/](https://github.com/jkanchelov/pixi-typescript-boilerplate/) - Highly configurable, ESlint & Prettier styled template with Webpack
-
 https://github.com/dakom/html5-boilerplate
 
 https://github.com/yahiko00/PixiProject
