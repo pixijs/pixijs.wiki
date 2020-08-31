@@ -14,6 +14,7 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 - [Learning PixiJS](https://github.com/kittykatattack/learningPixi) , for v4
 - [Pixi Starfighter tutorial](https://github.com/ivanpopelyshev/pixi-starfighter) Work in progress
 - [Tic Tac Toe](https://github.com/8Observer8/tic-tac-toe-socketio-ts) with detailed commits. SocketIO, Typescript. Work in progress
+- [Functional testing in Cypress](https://medium.com/@zenblender/functional-testing-of-a-hybrid-pixijs-react-app-281ed5ea04b3)
 
 ## Debugging and editor tools
 
