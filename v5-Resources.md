@@ -50,6 +50,10 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 - [pixi-viewport](https://github.com/davidfig/pixi-viewport/tree/pixi-v5) by @davidfig, very easy to use 2d Camera
 - [pixi-projection](https://github.com/pixijs/pixi-projection/) - 2.5D and 3D camera and transforms.
 
+## 3D Objects
+
+- [pixi-3d](https://github.com/jnsmalm/pixi3d) - 3D Models loader, PBR, dynamic lights. Does not depend on `pixi-projection`
+
 ## Performance
 
 - [pixi-batch-renderer](https://github.com/pixijs/pixi-batch-renderer/) by [@SukantPal](https://github.com/SukantPal), good documented plugin for custom batch rendering.
