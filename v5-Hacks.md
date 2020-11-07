@@ -68,6 +68,10 @@ Cs stands for "color of source" , bunny texture.
 
 Formulae is taken from css blending documentation, https://www.w3.org/TR/compositing-1/#blendingoverlay
 
+### Blending filters
+
+Using [pixi-picture](https://github.com/pixijs/pixi-picture) its possible to emulate blending modes using extra backdrop input for a filter. You have to specify [shader parts](https://github.com/pixijs/pixi-picture/blob/master/src/ShaderParts.ts) for that. 
+
 ## Filters
 
 ### Re-use previous frame of filtered object
