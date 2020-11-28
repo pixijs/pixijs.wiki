@@ -23,6 +23,11 @@ All things pixi such as overview, tutorials, projects and examples can be found 
 - [Pixi Console](https://github.com/jkanchelov/pixi-console) by @jkanchelov Shows errors from actual console, useful for debugging mobile games.
 - [pixi-fiddle](https://github.com/SukantPal/pixi-fiddle) made & used by [@SukantPal](https://github.com/SukantPal) for using creating "fiddles" (like JSFiddle) to test features in the local PixiJS build
 
+
+## Game inputs
+
+- [pixi-virtual-joystick](https://github.com/endel/pixi-virtual-joystick), Touch controls for action games.
+
 ## Text & Input
 
 - [TextInput](https://github.com/Mwni/PIXI.TextInput) by @Mwni
