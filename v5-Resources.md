@@ -2,6 +2,8 @@
 
 All things pixi such as overview, tutorials, projects and examples can be found here [Pixijs.com](http://www.pixijs.com/)
 
+A new documentation site that contains the main API + community plugin is https://api.pixijs.io/
+
 ## Tutorials
 
 - [Setting up PixiJS BitmapText](https://www.adammarcwilliams.co.uk/creating-bitmap-text-pixi/)
