@@ -14,6 +14,9 @@
 
 [:moneybag: Sponsor](https://opencollective.com/pixijs)
 
+**Version 6**
+- [[Migration Guide|v6-Migration-Guide]]
+
 **Version 5**
 - [[Migration Guide|v5-Migration-Guide]]
 - [[Creating Filters|v5-Creating-filters]]
