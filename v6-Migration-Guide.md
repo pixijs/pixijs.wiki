@@ -26,3 +26,13 @@ If you're using TypeScript, make sure the follow is added to your tsconfig.json:
   }
 }
 ```
+
+## Mesh internals
+
+If you ever overrode `Mesh._renderDefault` to take into account more uniforms, you could have copy this line:
+
+https://github.com/pixijs/pixi.js/blob/b05fb9c4b31efda244d40b680f6abf304c9daec3/packages/mesh/src/Mesh.ts#L314-L317
+
+Remove the if, leave the contents, otherwise you might not get correct sync uniform for `translationMatrix`, or even worse - get null pointer.
+
+https://github.com/pixijs/pixi.js/blob/2a4bb1f2b015bd557d9c037d8886f68a467cf40d/packages/mesh/src/Mesh.ts#L318
