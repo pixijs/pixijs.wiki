@@ -12,7 +12,9 @@
 
 [:floppy_disk: Releases](https://github.com/pixijs/pixi.js/releases)
 
-[:moneybag: Sponsor](https://opencollective.com/pixijs)
+[🎗️ Sponsor](https://opencollective.com/pixijs)
+
+[[:moneybag: Bounties|Bounties]]
 
 **Version 6**
 - [[Migration Guide|v6-Migration-Guide]]
