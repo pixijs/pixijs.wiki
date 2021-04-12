@@ -25,6 +25,10 @@ A new documentation site that contains the main API + community plugin is https:
 - [Pixi Console](https://github.com/jkanchelov/pixi-console) by @jkanchelov Shows errors from actual console, useful for debugging mobile games.
 - [pixi-fiddle](https://github.com/SukantPal/pixi-fiddle) made & used by [@SukantPal](https://github.com/SukantPal) for using creating "fiddles" (like JSFiddle) to test features in the local PixiJS build
 
+## Tweens & Animation
+
+
+- [pixi-actions](https://github.com/srpatel/pixi-actions) by @srpatel . Little library for combining tweens/animations of DisplayObjects, inspired by the LibGDX action system
 
 ## Game inputs
 
