@@ -18,6 +18,7 @@
 
 **Version 6**
 - [[Migration Guide|v6-Migration-Guide]]
+- [[Boilerplates|v6-Boilerplate]]
 
 **Version 5**
 - [[Migration Guide|v5-Migration-Guide]]
