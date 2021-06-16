@@ -13,7 +13,7 @@ The Core Team is comprised of a handful of dedicated individuals who volunteer t
 |**Yevhenii Huselietov**  | Member            | 🇺🇦        | [@cursedcoder](https://github.com/cursedcoder)              | [@cursedcoder](https://twitter.com/cursedcoder)                 |
 |**Shukant Kumar Pal**  | Member            | :us:        | [@SukantPal](https://github.com/SukantPal)              | [@ShukantP](https://twitter.com/ShukantP)   
 |**Sean**               | Member            | :gb:        | [@Zyie](https://github.com/Zyie)                 | |
-
+|**Milton Candelero**   | Member            | 🇦🇷          | [@miltoncanderelo](https://github.com/miltoncandelero) | [@MiltonCandelero](https://twitter.com/miltoncandelero) |
 ## Roles
 
 All Members Can:
