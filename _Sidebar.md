@@ -19,6 +19,7 @@
 **Version 6**
 - [[Migration Guide|v6-Migration-Guide]]
 - [[Boilerplates|v6-Boilerplate]]
+- [[Resources & Plugins|v6-Resources]]
 
 **Version 5**
 - [[Migration Guide|v5-Migration-Guide]]
