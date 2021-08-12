@@ -6,6 +6,8 @@ A new documentation site that contains the main API + community plugin is https:
 
 ## Tutorials
 
+- [matter-pixi](https://github.com/celsowhite/matter-pixi), MatterJS + PixiJS demo and article
+
 ## Guides
 
 ## Debugging and editor tools
