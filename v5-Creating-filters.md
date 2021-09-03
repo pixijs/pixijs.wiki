@@ -198,7 +198,7 @@ Input, output and screen coords are the same in that case, and you don't have to
 ## Conversion functions
 
 ```glsl
-vTextureCoord // normalized filter
+vTextureCoord // normalized input
 vTextureCoord * inputSize.xy // filter pixel(css)
 vTextureCoord * inputSize.xy + outputFrame.xy // screen pixel(css) coord
 vTextureCoord * inputSize.xy / outputFrame.zw // filter (normalized)
