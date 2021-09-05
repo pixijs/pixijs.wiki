@@ -8,6 +8,10 @@ A new documentation site that contains the main API + community plugin is https:
 
 - [matter-pixi](https://github.com/celsowhite/matter-pixi), MatterJS + PixiJS demo and article
 
+## Improvement for stage tree
+
+- [oixi2](https://github.com/WLDragon/oixi2) Componentized development, `OText('anchor=0.5', 'Hello Oixi2!')`
+
 ## Guides
 
 ## Debugging and editor tools
