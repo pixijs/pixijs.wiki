@@ -108,6 +108,12 @@ Place in PixiJS source code where that workaround is introduced: https://github.
 
 Port of example with buffers: https://www.pixiplayground.com/#/edit/iITifzG1lQqrpvf5wQfGK is port of https://www.shadertoy.com/view/ld3GWS
 
+### Derivatives:
+
+Here is example that works in both webgl1 & webgl2: https://www.pixiplayground.com/#/edit/W4xeiP6POKeb66ENULseB
+
+If you want make it easier, just use `PIXI.PREFER_ENV = PIXI.ENV.WEBGL1` , that way you can omit many IF's
+
 ## Extract
 
 In general, for any case that is not working, we recommend to switch to renderTexture form of Extract:
