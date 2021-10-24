@@ -2,7 +2,7 @@
 
 The Core Team is comprised of a handful of dedicated individuals who volunteer their time to make PixiJS better. None of the Core Team is paid directly to develop PixiJS, but for many members it is closely related with their professional day-jobs.
 
-| Name                  | Role              | Country   | Github                                                | Twitter                                                   |
+| Name                  | Role              | Country   | GitHub                                                | Twitter                                                   |
 |:---------------------:|:-----------------:|:---------:|:-----------------------------------------------------:|:---------------------------------------------------------:|
 |**Mat Groves**         | Owner, Creator    | :gb:      | [@GoodBoyDigital](https://github.com/GoodBoyDigital)  | [@doormat23](https://twitter.com/doormat23)               |
 |**Chad Engler**        | Owner             | :us:      | [@englercj](https://github.com/englercj)              | [@rolnaaba](https://twitter.com/rolnaaba)                 |
