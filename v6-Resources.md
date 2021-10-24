@@ -37,8 +37,8 @@ A new documentation site that contains the main API + community plugin is https:
 
 ## Performance
 
-- [pixi-batch-renderer](https://github.com/pixijs/pixi-batch-renderer/) by [@SukantPal](https://github.com/SukantPal), good documented plugin for custom batch rendering.
-- [pixi-essentials](https://github.com/SukantPal/pixi-essentials) by [@SukantPal](https://github.com/SukantPal), a mini-SDK for enterprise-level applications built for performance
+- [pixi-batch-renderer](https://github.com/pixijs/pixi-batch-renderer/) by [@ShukantPal](https://github.com/ShukantPal), good documented plugin for custom batch rendering.
+- [pixi-essentials](https://github.com/ShukantPal/pixi-essentials) by [@ShukantPal](https://github.com/ShukantPal), a mini-SDK for enterprise-level applications built for performance
 
 ## User interface (UI)
 
