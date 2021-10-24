@@ -7,6 +7,7 @@ A new documentation site that contains the main API + community plugin is https:
 ## Tutorials
 
 - [matter-pixi](https://github.com/celsowhite/matter-pixi), MatterJS + PixiJS demo and article
+- [The Sophisticated Developer](http://www.shukantpal.com) is a blog by PixiJS maintainer, [@ShukantP](https://github.com/ShukantPal)
 
 ## Improvement for stage tree
 
@@ -14,7 +15,9 @@ A new documentation site that contains the main API + community plugin is https:
 
 ## Guides
 
-## Debugging and editor tools
+## Tools
+
+- [Shukant's Texture Tool](https://compressor.shukantpal.com) is an online texture tool developed by PixiJS maintainer, [@ShukantP](https://github.com/ShukantPal), for generating compressed textures from regular images.
 
 ## Tweens & Animation
 
