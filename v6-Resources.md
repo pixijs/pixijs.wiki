@@ -62,4 +62,4 @@ A new documentation site that contains the main API + community plugin is https:
 
 - PixiJS Slack - ask someone, its by invitation. The only place that has all PixiJS core team
 - [Forum](http://www.html5gamedevs.com/forum/15-pixijs/)
-- [Discord channel](https://discord.gg/E3MS6YTnDw) in WebGL/WebGPU server. Join #pixi-js and have fun!
+- [Discord channel](https://discord.com/invite/QrnxmQUPGV) in WebGL/WebGPU server. Join #pixi-js and have fun!
