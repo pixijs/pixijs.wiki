@@ -6,3 +6,10 @@ When you're _upgrading_ using `npm` please completely uninstall instead of just 
 npm uninstall pixi.js
 npm install pixi.js
 ```
+
+If you are using any PixiJS community plugins, please make sure to uninstall those too:
+
+```
+npm uninstall pixi.js @pixi/particle-emitter pixi-sound
+npm install pixi.js @pixi/particle-emitter pixi-sound
+```
