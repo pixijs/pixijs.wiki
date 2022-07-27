@@ -40,6 +40,7 @@ const renderer = new Renderer();
 renderer.plugins.sayHi.speak();
 ```
 
+Run this [code example](https://jsfiddle.net/bigtimebuddy/mfeLtkys/).
 
 
 
