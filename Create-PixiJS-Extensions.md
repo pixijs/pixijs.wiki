@@ -17,11 +17,11 @@ Name | Description
 Here's an example of simple Renderer plugin.
 
 ```js
-import { extensions, ExtensionType } from '@pixi/core';
+import { extensions, ExtensionType } from 'pixi.js';
 
 class SayHiPlugin {
   static extension = {
-    type: ExtensionType.Renderer,
+    type: ExtensionType.RendererPlugin,
     name: 'sayHi',
   };
   speak() {
@@ -43,5 +43,14 @@ renderer.plugins.sayHi.speak();
 Run this [code example](https://jsfiddle.net/bigtimebuddy/mfeLtkys/).
 
 
+## Removing Extensions 
 
+The extensions API also allows for removing extensions. This is useful if you want to remove default plugins or behaviors.
+
+```js
+import { extensions, AccessibilityManager } from 'pixi.js';
+
+
+extensions.remove(AccessibilityManager);
+``` 
 
