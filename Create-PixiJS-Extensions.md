@@ -17,11 +17,11 @@ Name | Description
 Here's an example of simple Renderer plugin.
 
 ```js
-import { extensions, ExtensionTypes } from '@pixi/core';
+import { extensions, ExtensionType } from '@pixi/core';
 
 class SayHiPlugin {
   static extension = {
-    type: ExtensionTypes.Renderer,
+    type: ExtensionType.Renderer,
     name: 'sayHi',
   };
   speak() {
