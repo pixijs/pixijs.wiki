@@ -29,6 +29,17 @@ class SayHiPlugin {
   }
 }
 
+// Alternatively your plugin could be an object, such as with the @pixi/assets parsers
+//  const SayHiPlugin = {
+//   extension: {
+//     type: ExtensionType.RendererPlugin,
+//     name: 'sayHi',
+//   },
+//   speak() {
+//     console.log('Hi!');
+//   }
+// }
+
 // Make sure to "register" the extension!
 extensions.add(SayHiPlugin);
 ```
