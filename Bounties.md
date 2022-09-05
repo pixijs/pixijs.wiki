@@ -14,7 +14,7 @@ Important notes about submitting pull-requests for bounties:
 
 ## 📣  Sponsoring
 
-If you are a developer or company working on a project and you'd like to sponsor a one-off bounty, please reach out to Matt Karl `@bigtimebuddy` on [PixiJS Slack](https://pixijs.slack.com/) and he can arrange the details.
+If you are a developer or company working on a project and you'd like to sponsor a one-off bounty, please reach out to Matt Karl `@bigtimebuddy` at hello@mattkarl.com and he can arrange the details.
 
 * Sponsors should please make one-time donations to [Open Collective](https://opencollective.com/pixijs/)
 * We kindly request that sponsors please add an addition 10% to the bounty to cover Open Collective's fees
