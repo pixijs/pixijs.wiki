@@ -17,6 +17,9 @@
 [[:moneybag: Bounties|Bounties]]
 
 **Version 6**
+- [[Migration Guide|v7-Migration-Guide]]
+
+**Version 6**
 - [[Migration Guide|v6-Migration-Guide]]
 - [[Boilerplates|v6-Boilerplate]]
 - [[Resources & Plugins|v6-Resources]]
