@@ -42,3 +42,71 @@ const image = Sprite.from(texture);
 ## Abandon the use of peerDependencies
 
 PixiJS heavily uses peerDependencies in the **package.json** of each package. This design choice has plagued Pixi with all sorts of issues. It's a breaking change to remove, so now was a good time. We have decided to completely remove peerDependencies, instead opting for _nothing_. This should make installing and upgrading `pixi.js` much easier. We are working on some updating tooling for composing a custom version with packages.
+
+## Other Changes
+
+* Browser builds have been removed for all packages. Browser builds are only provided for `pixi.js` and `pixi.js-legacy`.
+* Removes `Graphics.nextRoundedRectBehavior` this is now the default behavior
+* Removes `Text.nextLineHeightBehavior` this is now the default behavior
+* `AbstractBatchRenderer` and `BatchPluginFactory` has been removed. Either extends `BatchRenderer` or use `setShaderGenerator` on the default BatchRenderer, (e.g., `renderer.plugins.batch`)
+* BatchRenderer is installed by default in `@pixi/core`, no need to `Renderer.registerPlugin('batch', BatchRenderer)` anymore
+
+
+### Exports from `@pixi/core`
+
+The `@pixi/core` package now exports the following packages.
+
+* `@pixi/math`
+* `@pixi/contants`
+* `@pixi/utils`
+* `@pixi/runner`
+* `@pixi/settings`
+* `@pixi/ticker`
+
+While it should still work to use these packages directly, it's recommended, that you use `@pixi/core` instead.
+
+```js
+import { Rectangle } from '@pixi/math';
+import { settings } from '@pixi/settings';
+import { ALPHA_MODES } from '@pixi/constants';
+import { string2hex } from '@pixi/utils';
+```
+Becomes:
+```js
+import { Rectangle, settings, ALPHA_MODES, utils } from '@pixi/core';
+
+const { string2hex } = utils;
+```
+
+### Extract and Prepare Systems
+
+Extract and prepare plugins have been converted to Renderer "systems". 
+
+```js
+renderer.plugins.extract
+renderer.plugins.prepare
+```
+
+Now becomes:
+
+```js
+renderer.extract
+renderer.prepare
+```
+
+
+### Extensions Self-Install
+
+Extensions now install themself, so you should only need to import the class in order to use. For example, in v6:
+
+```js
+import { AccessibilityManager } from '@pixi/accessibility';
+import { extensions } from '@pixi/core';
+extensions.add(AccessibilityManager);
+```
+
+Now becomes:
+
+```js
+import '@pixi/accessibility';
+```
