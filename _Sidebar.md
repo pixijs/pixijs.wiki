@@ -16,7 +16,7 @@
 
 [[:moneybag: Bounties|Bounties]]
 
-**Version 6**
+**Version 7**
 - [[Migration Guide|v7-Migration-Guide]]
 
 **Version 6**
