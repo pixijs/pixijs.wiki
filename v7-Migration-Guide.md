@@ -47,7 +47,7 @@ PixiJS heavily uses `peerDependencies` in the **package.json** within each packa
 
 ## 👂 Other Changes
 
-* Browser builds have been removed for all packages. Browser builds are only provided for `pixi.js` and `pixi.js-legacy`.
+* Browser builds have been removed for all packages, with the exception of `pixi.js` and `pixi.js-legacy`.
 * Removes `Graphics.nextRoundedRectBehavior` this is now the default behavior
 * Removes `Text.nextLineHeightBehavior` this is now the default behavior
 * `AbstractBatchRenderer` and `BatchPluginFactory` has been removed. Either extends `BatchRenderer` or use `setShaderGenerator` on the default BatchRenderer, (e.g., `renderer.plugins.batch`)
