@@ -110,3 +110,20 @@ Now becomes:
 ```js
 import '@pixi/accessibility';
 ```
+
+## ☝️ Suggestions for Upgrading
+
+If you're planning on transitioning your code from v6, it would be helpful to implement some of the more dramatic changes in v6 first before upgrading to v7:
+
+* Update to the latest v6.5.x
+* Switch to the Events package by installing `@pixi/events` and swapping InteractionManager.
+```js
+import { InteractionManager, extensions } from 'pixi.js';
+import { EventSystem } from '@pixi/events';
+
+extensions.remove(InteractionManager);
+extensions.add(EventSystem);
+```
+* Switch to the Assets package by installing `@pixi/assets` and swapping for Loader. For more information on implementing Assets, see [this guide](https://pixijs.io/guides/basics/assets.html).
+* Set `Graphics.nextRoundedRectBehavior = true`, this uses arcs for corner radius instead of bezier curves.
+* Set `Text.nextLineHeightBehavior = true`, this defaults to the DOM-like behavior for line height.
