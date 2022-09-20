@@ -1,10 +1,10 @@
 # Overview
 
-First and foremost, PixiJS v7 is a modernization release that reflects changes in the ecosystem since PixiJS was first published over six years ago. Browsers have gotten better, but PixiJS hasn't really take advantage of some of the new features like `fetch`, `Workers`, modern JavaScript language features. This changes keeps intact pretty much all of the high-level DisplayObjects, like Sprite, Graphics, Mesh, etc. Aside from a few things, this update should be medium to low impact for most uses.
+First and foremost, PixiJS v7 is a modernization release that reflects changes in the ecosystem since PixiJS was first published over six years ago. Browsers have gotten better, but PixiJS hasn't really taken advantage of some of the new features like `fetch`, `Workers`, modern JavaScript language syntax. This release keeps intact much of the high-level DisplayObjects (e.g., Sprite, Graphics, Mesh, etc). Aside from a few things, this release should be medium to low impact for most uses.
 
 ## 👋 Dropping Internet Explorer
 
-Microsoft officially ended support for IE, so we decided to follow. It simplified a lot of our modernizations since IE was an outliner from Safari/Chrome/Firefox/Edge and mobile browser. If you need support for IE, please consider using Babel or some other trans-piling tool.
+Microsoft officially ended support for IE, so we decided to follow. It simplified many of our modernizations since IE was an outliner from Safari/Chrome/Firefox/Edge and mobile browsers. If you need support for IE, please consider using Babel or some other trans-piling tool.
 
 ## 🗑️ Remove Polyfills 
 
@@ -12,11 +12,11 @@ We removed the bundled polyfills such as `requestAnimationFrame` and `Promise`. 
 
 ## 💬 Output ES2020 (modules) and ES2017 (browser)
 
-PixiJS historically only output in ES5 (no classes!). This new output standard allows us to at least use ES2017 features that previously we couldn't use, like `String.prototype.startsWith`, `Array.prototype.contains`, etc. No only does it make the code more readable, but the output looks much nicer as well. For modules, we are outputting ES2020, which has things like nullish coalescing. If your project needs to have backward-support, you can use Babel to easily transpile these things or polyfill.
+PixiJS historically only output in ES5 (no classes!). A new output standard allows us to use ES2017 features that previously we couldn't use, like `String.prototype.startsWith`, `Array.prototype.contains`, etc. Not only does it make the code more readable, but the output looks nicer as well. For modules we are outputting ES2020, which contains syntax like nullish coalescing (`??`). If your project needs to have backward compatibility, you can use [Babel](https://babeljs.io/) to transpile or polyfill.
 
 ## 🐭 Replaces InteractionManager with EventSystem
 
-InteractionManager was getting extremely complex and difficult to maintained. Very few people really understood the code. We decided to move to FederatedEvents, which is more concise, better aligned with the DOM and supports things like bubbling that previously the InteractionManager didn't have. The great news, is you shouldn't have to change code, as it is largely a drop-in replacement. We added `addEventListener` and `removeEventListener` APIs to DisplayObject which have the same DOM signature. These can be used instead of `on` and `off`.
+InteractionManager was getting complex and difficult to maintain. Few core team members understood the code. We decided to move to FederatedEvents, which is concise, better aligned with the DOM, and supports things like bubbling. The good news, is you shouldn't have to change code, as it is largely a drop-in replacement. We added `addEventListener` and `removeEventListener` APIs to DisplayObject which have the same DOM signature and can be used instead of `on` and `off`.
 
 ## 📦 Replaces Loader with Assets
 
@@ -32,6 +32,8 @@ loader.load((loader, resources) => {
 });
 ```
 
+Now becomes:
+
 ```js
 import { Assets, Sprite } from 'pixi.js';
 
@@ -41,7 +43,7 @@ const image = Sprite.from(texture);
 
 ## 🤝 Abandon the use of peerDependencies
 
-PixiJS heavily uses peerDependencies in the **package.json** of each package. This design choice has plagued Pixi with all sorts of issues. It's a breaking change to remove, so now was a good time. We have decided to completely remove peerDependencies, instead opting for _nothing_. This should make installing and upgrading `pixi.js` much easier. We are working on some updating tooling for composing a custom version with packages.
+PixiJS heavily uses peerDependencies in the **package.json** within each package. This design choice has plagued Pixi with many issues. It's a breaking change to remove, so now was a good time. We have decided to completely remove `peerDependencies`, instead opting for _nothing_. This should make installing and upgrading `pixi.js` much easier. We are working on updating [our tooling](https://pixijs.io/customize) for composing a custom version with packages.
 
 ## 👂 Other Changes
 
@@ -50,7 +52,6 @@ PixiJS heavily uses peerDependencies in the **package.json** of each package. Th
 * Removes `Text.nextLineHeightBehavior` this is now the default behavior
 * `AbstractBatchRenderer` and `BatchPluginFactory` has been removed. Either extends `BatchRenderer` or use `setShaderGenerator` on the default BatchRenderer, (e.g., `renderer.plugins.batch`)
 * BatchRenderer is installed by default in `@pixi/core`, no need to `Renderer.registerPlugin('batch', BatchRenderer)` anymore
-
 
 ### Exports from `@pixi/core`
 
@@ -63,7 +64,7 @@ The `@pixi/core` package now exports the following packages.
 * `@pixi/settings`
 * `@pixi/ticker`
 
-While it should still work to use these packages directly, it's recommended, that you use `@pixi/core` instead.
+While it should still work to use these packages directly, it's recommended that you use `@pixi/core` instead.
 
 ```js
 import { Rectangle } from '@pixi/math';
@@ -71,7 +72,7 @@ import { settings } from '@pixi/settings';
 import { ALPHA_MODES } from '@pixi/constants';
 import { string2hex } from '@pixi/utils';
 ```
-Becomes:
+Now becomes:
 ```js
 import { Rectangle, settings, ALPHA_MODES, utils } from '@pixi/core';
 
@@ -94,10 +95,9 @@ renderer.extract
 renderer.prepare
 ```
 
-
 ### Extensions Self-Install
 
-Extensions now install themself, so you should only need to import the class in order to use. For example, in v6:
+Extensions now install themselves, so you should only need to import the class in order to use. For example, in v6:
 
 ```js
 import { AccessibilityManager } from '@pixi/accessibility';
