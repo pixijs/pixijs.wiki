@@ -12,7 +12,7 @@ We removed the bundled polyfills such as `requestAnimationFrame` and `Promise`. 
 
 ## 💬 Output ES2020 (modules) and ES2017 (browser)
 
-PixiJS historically only output in ES5 (no classes!). A new output standard allows us to use ES2017 features that previously we couldn't use, like `String.prototype.startsWith`, `Array.prototype.contains`, etc. Not only does it make the code more readable, but the output looks nicer as well. For modules we are outputting ES2020, which contains syntax like nullish coalescing (`??`). If your project needs to have backward compatibility, you can use [Babel](https://babeljs.io/) to transpile or polyfill.
+PixiJS historically only published ES5 (no classes!). A new output standard allows us to use ES2017 features that previously we couldn't use (e.g., `String.prototype.startsWith`, `Array.prototype.contains`, etc). Not only does it make the code more readable, but the output looks nicer as well. For modules we are outputting ES2020, which contains syntax like nullish coalescing (`??`). If your project needs to have backward compatibility, you can use [Babel](https://babeljs.io/) to transpile or polyfill.
 
 ## 🐭 Replaces InteractionManager with EventSystem
 
