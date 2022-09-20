@@ -4,7 +4,7 @@ First and foremost, PixiJS v7 is a modernization release that reflects changes i
 
 ## 👋 Dropping Internet Explorer
 
-Microsoft officially ended support for IE, so we decided to follow. It simplified many of our modernizations since IE was an outliner from Safari/Chrome/Firefox/Edge and mobile browsers. If you need support for IE, please consider using Babel or some other trans-piling tool.
+Microsoft officially ended support for IE, so we decided to follow. It simplified many of our modernizations since IE was an outliner from Safari/Chrome/Firefox/Edge and mobile browsers. If you need support for IE, please consider using [Babel](https://babeljs.io/) or some other trans-piling tool.
 
 ## 🗑️ Remove Polyfills 
 
