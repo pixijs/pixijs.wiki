@@ -127,3 +127,8 @@ extensions.add(EventSystem);
 * Switch to the Assets package by installing `@pixi/assets` and swapping for Loader. For more information on implementing Assets, see [this guide](https://pixijs.io/guides/basics/assets.html).
 * Set `Graphics.nextRoundedRectBehavior = true`, this uses arcs for corner radius instead of bezier curves.
 * Set `Text.nextLineHeightBehavior = true`, this defaults to the DOM-like behavior for line height.
+
+## 🏗️ Plugin Supported
+
+* [x] [PixiJS Sound](https://github.com/pixijs/sound) v5.0.0+
+* [x] [PixiJS HTMLText](https://github.com/pixijs/html-text) v3.0.0+
