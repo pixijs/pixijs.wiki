@@ -133,6 +133,6 @@ extensions.add(EventSystem);
 * [x] [PixiJS Sound](https://github.com/pixijs/sound) v5.0.0+
 * [x] [PixiJS HTMLText](https://github.com/pixijs/html-text) v3.0.0+
 * [ ] [PixiJS Filters](https://github.com/pixijs/filters) _In Progress_
-* [ ] [PixiJS GIF](https://github.com/pixijs/gif) _In Progress_
+* [x] [PixiJS GIF](https://github.com/pixijs/gif) v2.0.0+
 * [ ] [PixiJS Spine](https://github.com/pixijs/spine) _In Progress_
 * [ ] [PixiJS Layers](https://github.com/pixijs/layers) _In Progress_
