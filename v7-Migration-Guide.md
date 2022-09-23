@@ -140,5 +140,7 @@ app.renderer.addSystem(EventSystem, 'events');
 * [x] [PixiJS HTMLText](https://github.com/pixijs/html-text) v3.0.0+
 * [x] [PixiJS Filters](https://github.com/pixijs/filters) v5.0.0+
 * [x] [PixiJS GIF](https://github.com/pixijs/gif) v2.0.0+
-* [ ] [PixiJS Spine](https://github.com/pixijs/spine) _In Progress_
-* [ ] [PixiJS Layers](https://github.com/pixijs/layers) _In Progress_
+* [ ] [PixiJS Spine](https://github.com/pixijs/spine)
+* [ ] [PixiJS Particle Emitter](https://github.com/pixijs/particle-emitter)
+* [ ] [PixiJS Animate](https://github.com/pixijs/animate)
+* [ ] [PixiJS Layers](https://github.com/pixijs/layers)
