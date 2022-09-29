@@ -111,6 +111,27 @@ Now becomes:
 import '@pixi/accessibility';
 ```
 
+### Using hitTest with Events
+
+With the new events system, one of the common APIs that changed is `hitTest.
+
+```js
+import {Application} from 'pixi.js';
+
+const app = new Application();
+app.renderer.plugins.interaction.hitTest({x, y});
+```
+
+Now becomes:
+
+```js
+import {Application, EventBoundary} from 'pixi.js';
+
+const app = new Application();
+const boundary = new EventBoundary(app.stage);
+boundary.hitTest(x, y);
+```
+
 ## ☝️ Suggestions for Upgrading
 
 If you're planning on transitioning your code from v6, it would be helpful to implement some of the more dramatic changes in v6 first before upgrading to v7:
