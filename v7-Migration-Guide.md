@@ -132,6 +132,30 @@ const boundary = new EventBoundary(app.stage);
 boundary.hitTest(x, y);
 ```
 
+### New Async Extract Methods
+
+The following methods are now async and return a Promise.
+
+* `CanvasExtract.base64()`
+* `CanvasExtract.image()`
+* `Extract.base64()`
+* `Extract.image()`
+
+```js
+import {Application, EventBoundary} from 'pixi.js';
+
+const app = new Application();
+const dataUri = app.renderer.extract.base64();
+```
+
+Now becomes:
+```js
+import {Application, EventBoundary} from 'pixi.js';
+
+const app = new Application();
+const dataUri = await app.renderer.extract.base64();
+```
+
 ## ☝️ Suggestions for Upgrading
 
 If you're planning on transitioning your code from v6, it would be helpful to implement some of the more dramatic changes in v6 first before upgrading to v7:
