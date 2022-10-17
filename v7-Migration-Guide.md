@@ -156,6 +156,31 @@ const app = new Application();
 const dataUri = await app.renderer.extract.base64();
 ```
 
+### Property `buttonMode` has been removed
+
+The property `buttonMode` was a convenience for toggling the `cursor` property between `pointer` and `null`. It has now been removed.
+
+```js
+sprite.buttonMode = true;
+```
+
+Now becomes:
+
+```js
+sprite.cursor = 'pointer';
+```
+
+If you would like to re-add this functionality, you can [patch DisplayObject's prototype](https://jsfiddle.net/bigtimebuddy/ygka52dr/):
+
+```js
+import { DisplayObject } from 'pixi.js';
+
+Object.defineProperty(DisplayObject.prototype, 'buttonMode', {
+  get() { return this.cursor === 'pointer'; },
+  set(value) { this.cursor = value ? 'pointer' : null; },
+});
+```
+
 ## ☝️ Suggestions for Upgrading
 
 If you're planning on transitioning your code from v6, it would be helpful to implement some of the more dramatic changes in v6 first before upgrading to v7:
