@@ -156,6 +156,14 @@ const app = new Application();
 const dataUri = await app.renderer.extract.base64();
 ```
 
+### Interactive Move Events
+
+Interaction events in PixiJS now behave like the DOM in v7. This was intentional to align around behavior that would be familiar with developers, but obviously impacts the behavior with `pointermove`, `mousemove`, and `touchmove`.
+
+Like the DOM, move events are now _local_. This means that if you are outside the bounds of the object, you will not receive a move event. Generally, you should consider adding move events to the stage or parent instead of the DisplayObject itself.
+
+Working example: https://jsfiddle.net/bigtimebuddy/spnv4wm6/
+
 ### Property `buttonMode` has been removed
 
 The property `buttonMode` was a convenience for toggling the `cursor` property between `pointer` and `null`. It has now been removed.
