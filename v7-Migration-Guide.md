@@ -164,6 +164,24 @@ Like the DOM, move events are now _local_. This means that if you are outside th
 
 Working example: https://jsfiddle.net/bigtimebuddy/spnv4wm6/
 
+### Interactive Property Handlers are Removed
+
+Property-based handlers were removed from events. This was a feature of the old InteractionManager. For instance:
+
+```js
+sprite.pointertap = () => {
+ // handler the pointertap
+};
+```
+
+Now becomes:
+
+```js
+sprite.on('pointertap', () => {
+ // handler the pointertap
+});
+```
+
 ### Property `buttonMode` has been removed
 
 The property `buttonMode` was a convenience for toggling the `cursor` property between `pointer` and `null`. It has now been removed.
