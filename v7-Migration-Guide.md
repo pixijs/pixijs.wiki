@@ -237,7 +237,7 @@ app.renderer.addSystem(EventSystem, 'events');
 * [x] [PixiJS Filters](https://github.com/pixijs/filters) v5.0.0+
 * [x] [PixiJS GIF](https://github.com/pixijs/gif) v2.0.0+
 * [ ] [PixiJS Spine](https://github.com/pixijs/spine)
-* [ ] [PixiJS Particle Emitter](https://github.com/pixijs/particle-emitter)
+* [x] [PixiJS Particle Emitter](https://github.com/pixijs/particle-emitter)
 * [ ] [PixiJS Animate](https://github.com/pixijs/animate)
 * [x] [PixiJS Layers](https://github.com/pixijs/layers) v2.0.0+
 * [ ] [PixiJS Graphics Smooth](https://github.com/pixijs/graphics-smooth)
