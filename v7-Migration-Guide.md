@@ -240,5 +240,6 @@ app.renderer.addSystem(EventSystem, 'events');
 * [x] [PixiJS Particle Emitter](https://github.com/pixijs/particle-emitter) v5.0.8+
 * [ ] [PixiJS Animate](https://github.com/pixijs/animate)
 * [x] [PixiJS Layers](https://github.com/pixijs/layers) v2.0.0+
+* [x] [PixiJS Lights](https://github.com/pixijs/lights) v4.0.0+
 * [ ] [PixiJS Graphics Smooth](https://github.com/pixijs/graphics-smooth)
 * [ ] [PixiJS Tilemap](https://github.com/pixijs/tilemap)
