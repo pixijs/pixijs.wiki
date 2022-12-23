@@ -232,14 +232,16 @@ app.renderer.addSystem(EventSystem, 'events');
 
 ## 🏗️ Plugin Supported
 
-* [x] [PixiJS Sound](https://github.com/pixijs/sound) v5.0.0+
-* [x] [PixiJS HTMLText](https://github.com/pixijs/html-text) v3.0.0+
-* [x] [PixiJS Filters](https://github.com/pixijs/filters) v5.0.0+
-* [x] [PixiJS GIF](https://github.com/pixijs/gif) v2.0.0+
-* [ ] [PixiJS Spine](https://github.com/pixijs/spine)
-* [x] [PixiJS Particle Emitter](https://github.com/pixijs/particle-emitter) v5.0.8+
-* [ ] [PixiJS Animate](https://github.com/pixijs/animate)
-* [x] [PixiJS Layers](https://github.com/pixijs/layers) v2.0.0+
-* [x] [PixiJS Lights](https://github.com/pixijs/lights) v4.0.0+
-* [x] [PixiJS Graphics Smooth](https://github.com/pixijs/graphics-smooth) v1.0.0+
-* [ ] [PixiJS Tilemap](https://github.com/pixijs/tilemap)
+| Plugin | Compatible | Plugin Version Supported |
+|---|---|---|
+| [PixiJS Sound](https://github.com/pixijs/sound) | ✅ | v5.0.0+ |
+| [PixiJS HTMLText](https://github.com/pixijs/html-text) | ✅  | v3.0.0+ |
+| [PixiJS Filters](https://github.com/pixijs/filters) | ✅ | v5.0.0+ |
+| [PixiJS GIF](https://github.com/pixijs/gif) | ✅ | v2.0.0+ |
+| [PixiJS Spine](https://github.com/pixijs/spine) | ❌ | |
+| [PixiJS Particle Emitter](https://github.com/pixijs/particle-emitter) | ✅ | v5.0.8+ |
+| [PixiJS Animate](https://github.com/pixijs/animate) | ❌ | |
+| [PixiJS Layers](https://github.com/pixijs/layers) | ✅ | v2.0.0+ |
+| [PixiJS Lights](https://github.com/pixijs/lights) | ✅ | v4.0.0+ |
+| [PixiJS Graphics Smooth](https://github.com/pixijs/graphics-smooth) | ✅ | v1.0.0+ |
+| [PixiJS Tilemap](https://github.com/pixijs/tilemap) | ❌ | |
