@@ -55,7 +55,7 @@ PixiJS heavily uses `peerDependencies` in the **package.json** within each packa
 
 ### Exports from `@pixi/core`
 
-The `@pixi/core` package now exports the following packages.
+The `@pixi/core` package now depends and re-exports the following packages.
 
 * `@pixi/math`
 * `@pixi/contants`
@@ -64,7 +64,9 @@ The `@pixi/core` package now exports the following packages.
 * `@pixi/settings`
 * `@pixi/ticker`
 
-While it should still work to use these packages directly, it's recommended that you use `@pixi/core` instead.
+While some packages will still work when installed directly, others will not, since by installing them alongside `@pixi/core` you will be effectively importing two copies of the same code. 
+This will lead to errors where changing settings from `@pixi/settings` doesn't do anything since `@pixi/core` has its own version of that package. 
+It is recommended that you uninstall these from your project and use `@pixi/core` instead.
 
 ```js
 import { Rectangle } from '@pixi/math';
