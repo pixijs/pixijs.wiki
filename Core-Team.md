@@ -15,7 +15,7 @@ The Core Team is comprised of a handful of dedicated individuals who volunteer t
 | **Sean**                | Member            | :gb:        | [@Zyie](https://github.com/Zyie)                       |                                                         |
 | **Milton Candelero**    | Member            | :argentina: | [@miltoncanderelo](https://github.com/miltoncandelero) | [@MiltonCandelero](https://twitter.com/miltoncandelero) |
 | **Tianlan Zhou**        | Member            | :cn:        | [@SuperSodaSea](https://github.com/SuperSodaSea)       | [@super_soda](https://twitter.com/super_soda)           |
-| **Viktor Persson**      | Member.         | 🇸🇪            | [@vikpe](https://github.com/vikpe).                    | |
+| **Viktor Persson**      | Member.         | 🇸🇪            | [@vikpe](https://github.com/vikpe)                    | |
 
 ## Roles
 
