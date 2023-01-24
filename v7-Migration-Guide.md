@@ -240,7 +240,7 @@ app.renderer.addSystem(EventSystem, 'events');
 | [PixiJS HTMLText](https://github.com/pixijs/html-text) | ✅  | v3.0.0+ |
 | [PixiJS Filters](https://github.com/pixijs/filters) | ✅ | v5.0.0+ |
 | [PixiJS GIF](https://github.com/pixijs/gif) | ✅ | v2.0.0+ |
-| [PixiJS Spine](https://github.com/pixijs/spine) | ❌ | |
+| [PixiJS Spine](https://github.com/pixijs/spine) | ✅ | v4.0.0+ |
 | [PixiJS Particle Emitter](https://github.com/pixijs/particle-emitter) | ✅ | v5.0.8+ |
 | [PixiJS Animate](https://github.com/pixijs/animate) | ❌ | |
 | [PixiJS Layers](https://github.com/pixijs/layers) | ✅ | v2.0.0+ |
