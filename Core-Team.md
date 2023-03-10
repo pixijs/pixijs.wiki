@@ -12,7 +12,7 @@ The Core Team is comprised of a handful of dedicated individuals who volunteer t
 | **Andrew Start**        | Member            | :us:        | [@andrewstart](https://github.com/andrewstart)         |                                                         | ✅ |
 | **Yevhenii Huselietov** | Member            | :ukraine:   | [@cursedcoder](https://github.com/cursedcoder)         | [@cursedcoder](https://twitter.com/cursedcoder)         |
 | **Shukant Kumar Pal**   | Member            | :us:        | [@SukantPal](https://github.com/SukantPal)             | [@ShukantP](https://twitter.com/ShukantP)               | ✅ |
-| **Sean**                | Member            | :gb:        | [@Zyie](https://github.com/Zyie)                       |                                                         | ✅ |
+| **Sean Burns**                | Owner            | :gb:        | [@Zyie](https://github.com/Zyie)                       | [@\_Zyie\_](https://twitter.com/_Zyie_)                                                        | ✅ |
 | **Milton Candelero**    | Member            | :argentina: | [@miltoncanderelo](https://github.com/miltoncandelero) | [@MiltonCandelero](https://twitter.com/miltoncandelero) | ✅ |
 | **Tianlan Zhou**        | Member            | :cn:        | [@SuperSodaSea](https://github.com/SuperSodaSea)       | [@super_soda](https://twitter.com/super_soda)           | ✅ |
 | **Viktor Persson**      | Member.         | 🇸🇪            | [@vikpe](https://github.com/vikpe)                    | | ✅ |
