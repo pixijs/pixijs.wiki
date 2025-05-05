@@ -1,5 +1,8 @@
 ### I. Including PixiJS
 
+> [!CAUTION]
+> Our internal domain `pixijs.download` is NOT intended for production use-cases. Please consider another CDN or host PixiJS yourself. Sites found in violation of this will be banned from access the CDN directly.
+
 Include the PixiJS library in your project by linking to the PixiJS CDN. [More info here.](https://github.com/pixijs/pixi.js/wiki/FAQs#where-can-i-get-a-build)
 
 ```html
