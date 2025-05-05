@@ -1,6 +1,9 @@
 ## Where can I get a build?
 
-PixiJS automatically builds using http://travis-ci.org and uploads those builds to our S3 servers. The latest build for each branch (and tag) is kept there. You can download the latest build for any branch (or tag) with the following URLs:
+> [!CAUTION]
+> Our internal domain `pixijs.download` is NOT intended for production use-cases. Please consider another CDN or host PixiJS yourself. Sites found in violation of this will be banned from access the CDN directly.
+
+PixiJS automatically builds using GitHub Actions and uploads those builds to our S3 servers. The latest build for each branch (and tag) is kept there. You can download the latest build for any branch (or tag) with the following URLs:
 
 Unminified:
 
